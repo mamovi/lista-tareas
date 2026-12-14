@@ -1,0 +1,64 @@
+.hecha {
+    text-decoration: line-through;
+    color: grey;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: beige;
+}
+
+.formulario {
+    display: flex;
+    gap: 10px;
+}
+
+#tarea {
+    flex: 1;
+}
+
+#anadir {
+    background-color: cornflowerblue;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    padding: 8px 16px;
+}
+
+#lista {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#lista li {
+    background-color: cadetblue;
+    padding: 8px 16px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+#lista li:hover {
+    background-color: cornflowerblue;
+    color: white;
+    cursor: pointer;
+}
+
+h1 {
+    color: cornflowerblue;
+    text-align: center;
+}
+
+#contador {
+    font-size: 0.8rem;
+    color: gray;
+    text-align: center;
+}
