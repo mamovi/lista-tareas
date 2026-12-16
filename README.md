@@ -1,6 +1,6 @@
 # Lista de tareas
 
-Una lista de tareas sencilla hecha con HTML, CSS y JavaScript
+Una lista de tareas sencilla hecha con HTML, CSS y JavaScript.
 
 ## Demo
 
