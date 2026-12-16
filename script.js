@@ -13,23 +13,21 @@ function actualizarContador(){
     }
 }
 
-boton.addEventListener("click", function() {
-    if (campo.value === "") {
-        return;
-    }
+function crearTarea(texto){
     let nuevo = document.createElement("li");
-    nuevo.textContent = campo.value;
+    nuevo.textContent = texto;
     lista.appendChild(nuevo);
-    campo.value = "";
+
     contador ++;
     //actualizar texto
     actualizarContador();
+
     //click en tarea
     nuevo.addEventListener("click", function(){
         //se activa .hecha y tacha
         nuevo.classList.toggle("hecha");
     });
-    
+
     //dobleclick
     nuevo.addEventListener("dblclick", function(){
         //desaparece
@@ -39,4 +37,10 @@ boton.addEventListener("click", function() {
         //texto baja
         actualizarContador();
     });
+}
+
+boton.addEventListener("click", function() {
+    if (campo.value === "") return;
+    crearTarea(campo.value);
+    campo.value = "";
 });
