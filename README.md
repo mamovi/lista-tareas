@@ -1,6 +1,10 @@
 # Lista de tareas
 
-Una lista que añade cosas que hacer, las puedes tachar como realizadas y también las puedes quitar
+Una lista de tareas sencilla hecha con HTML, CSS y JavaScript
+
+## Demo
+
+[Pruébala aquí](https://mamovi.github.io/lista-tareas/)
 
 ## Funciones
 
