@@ -32,11 +32,24 @@ function crearTarea(texto){
     nuevo.addEventListener("dblclick", function(){
         //desaparece
         nuevo.remove();
+        guardar();
         //contador baja
         contador--;
         //texto baja
         actualizarContador();
     });
+    guardar();
+}
+
+function guardar(){
+    //Crear un array vacío textos.
+    let textos = [];
+    //Recorrer lista.children con un for 
+    //y meter en textos el texto de cada li (push).
+    for(let i = 0; i < lista.children.length; i++){
+        textos.push(lista.children[i].textContent);
+    }
+    localStorage.setItem("tareas", JSON.stringify(textos));
 }
 
 boton.addEventListener("click", function() {
